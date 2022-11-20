@@ -8,4 +8,4 @@
 
 팀원 : [정우준](https://github.com/JungwooJoon)
 
-팀원 : [박종관](https://github.com/little7279)
+팀원 : [박종관](https://github.com/echo2719)
